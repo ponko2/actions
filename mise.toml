@@ -1,5 +1,5 @@
 [tools]
-"aqua:owenlamont/ryl" = "latest"
+"github:owenlamont/ryl" = "latest"
 "npm:@commitlint/cli" = "latest"
 arbitre = "latest"
 editorconfig-checker = "latest"
