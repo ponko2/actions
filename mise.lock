@@ -173,12 +173,6 @@ url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-x86_64-pc-windows-
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
 repository_ids = { repository = "922514152" }
 
-[[tools."npm:@commitlint/cli"]]
-version = "21.3.0"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:6e35df615d75d2714e578cb5b973fc40f885f6b88928735b1daf889e71ee9faa" }
-backend = "npm:@commitlint/cli"
-specifiers = ["latest"]
-
 [[tools.oxfmt]]
 version = "0.81.0"
 aube = { path = ".mise/locks/oxfmt/0.81.0", digest = "sha256:f5ce8443939e5c8ac1b4a53f915abd71d5b5703321dba9269e363616ccffcc10" }
